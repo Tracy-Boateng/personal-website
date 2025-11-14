@@ -1,8 +1,6 @@
 @charset "utf-8";
 
-/* --------------------------------------------- */
-/*                 LUXURY VARIABLES              */
-/* --------------------------------------------- */
+
 
 :root {
     --ocean-deep: #0B1A2A;
@@ -18,9 +16,7 @@
     --transition: 0.35s ease;
 }
 
-/* --------------------------------------------- */
-/*                   GLOBAL                      */
-/* --------------------------------------------- */
+
 
 body {
     margin: 0;
@@ -48,9 +44,7 @@ section {
     padding: 100px 40px;
 }
 
-/* --------------------------------------------- */
-/*                    HEADER                     */
-/* --------------------------------------------- */
+/*  HEADER    */
 
 .lux-header {
     background: var(--ocean-medium);
@@ -82,9 +76,7 @@ section {
     color: var(--gold);
 }
 
-/* --------------------------------------------- */
-/*                HERO SECTION                   */
-/* --------------------------------------------- */
+/*Hero Section*/
 
 .hero-pro {
     padding: 150px 40px 130px;
@@ -164,9 +156,7 @@ section {
     transform: translateY(-10px);
 }
 
-/* --------------------------------------------- */
-/*               ABOUT SECTION                   */
-/* --------------------------------------------- */
+/*  About  */
 
 #about {
     background: linear-gradient(
@@ -199,32 +189,66 @@ section {
     color: var(--ocean-deep);
 }
 
-/* --------------------------------------------- */
-/*              SKILLS SECTION                   */
-/* --------------------------------------------- */
+
+
+/* #skills */
+   
 
 #skills {
-    background: var(--sand);
-    color: var(--ocean-deep);
+  background: var(--sand);
+  color: var(--ocean-deep);
+  text-align: center;
+  padding: 100px 40px;
 }
 
+#skills h1 {
+  font-size: 2.2rem;
+  color: var(--ocean-medium);
+  margin-bottom: 50px;
+  font-family: "Playfair Display", serif;
+}
+
+/* Grid wrapper */
+.lux-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Skill boxes */
 .skill-box {
-    background: var(--white);
-    color: var(--ocean-medium);
-    border-left: 5px solid var(--ocean-light);
-    border-radius: var(--radius);
-    padding: 25px;
-    box-shadow: var(--shadow);
-    transition: var(--transition);
+  background: var(--white);
+  color: var(--ocean-medium);
+  border-left: 5px solid var(--ocean-light);
+  border-radius: var(--radius);
+  padding: 25px;
+  box-shadow: var(--shadow);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .skill-box:hover {
-    transform: translateY(-5px);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
 }
 
-/* --------------------------------------------- */
-/*             TECH STACK SECTION                */
-/* --------------------------------------------- */
+.skill-box h3 {
+  margin-bottom: 12px;
+  color: var(--ocean-light);
+  font-family: "Poppins", sans-serif;
+}
+
+.skill-box p {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--ocean-deep);
+  font-size: 0.95rem;
+}
+
+
+/* TECH.S SECTION  */
 
 #techstack {
     background: linear-gradient(
@@ -245,9 +269,7 @@ section {
     filter: brightness(1.1);
 }
 
-/* --------------------------------------------- */
-/*              PROJECTS SECTION                 */
-/* --------------------------------------------- */
+/*PROJECTS*/
 
 #projects {
     background: var(--ocean-light);
@@ -268,11 +290,7 @@ section {
     background: rgba(255,255,255,0.18);
 }
 
-/* --------------------------------------------- */
-/*            CONTACT SECTION                    */
-/* --------------------------------------------- */
-
-/* ================= CONTACT SECTION ================= */
+/*CONTACT*/
 
 #contact {
     background: var(--sand);
@@ -288,7 +306,7 @@ section {
 /* Centered contact card */
 .lux-form {
     max-width: 520px;
-    margin: 0 auto;           /* center horizontally */
+    margin: 0 auto;           
     padding: 30px 28px;
     background: var(--white);
     border-radius: var(--radius);
@@ -298,7 +316,7 @@ section {
     gap: 18px;
 }
 
-/* Inputs & textarea styling */
+
 .lux-form input,
 .lux-form textarea {
     padding: 12px 14px;
@@ -312,15 +330,15 @@ section {
 
 /* Button in form uses the same .lux-btn styles */
 .lux-form .lux-btn {
-    align-self: flex-end;    /* button to the right */
+    align-self: flex-end;    
     margin-top: 8px;
 }
 
 
 
-/* --------------------------------------------- */
-/*                   FOOTER                      */
-/* --------------------------------------------- */
+
+/*   FOOTER    */
+
 
 .lux-footer {
     padding: 30px;
@@ -330,9 +348,7 @@ section {
     border-top: 1px solid rgba(255,255,255,0.15);
 }
 
-/* --------------------------------------------- */
-/*               SCROLL ANIMATION                */
-/* --------------------------------------------- */
+
 
 .fade-up {
     opacity: 0;
@@ -345,4 +361,131 @@ section {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+
+/*    RESPONSIVE DESIGN     */
+
+
+/* Tablets & small laptops */
+@media (max-width: 1024px) {
+  section {
+    padding: 70px 30px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-image-frame img {
+    width: 280px;
+  }
+
+  .lux-header {
+    padding: 18px 30px;
+  }
+
+  .lux-nav a {
+    margin-left: 18px;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+}
+
+/*  Tablets portrait & large phones */
+@media (max-width: 768px) {
+  section {
+    padding: 60px 25px;
+  }
+
+  .hero-pro {
+    padding: 120px 25px 100px;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .hero-inner {
+    gap: 30px;
+  }
+
+  .hero-image-frame img {
+    width: 230px;
+  }
+
+  .lux-header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .lux-nav a {
+    margin: 0 10px;
+    display: inline-block;
+  }
+
+  .skill-box {
+    margin-bottom: 25px;
+  }
+
+  .lux-form {
+    width: 90%;
+    padding: 25px 20px;
+  }
+}
+
+/*Phones */
+@media (max-width: 480px) {
+  h1, h2, h3 {
+    font-size: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .hero-image-frame img {
+    width: 180px;
+  }
+
+  .hero-btn {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
+
+  .lux-header {
+    padding: 15px 18px;
+  }
+
+  .lux-nav a {
+    font-size: 0.9rem;
+  }
+
+  .lux-form input,
+  .lux-form textarea {
+    font-size: 0.9rem;
+  }
+
+  .lux-form .lux-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  section {
+    padding: 50px 20px;
+  }
+
+  .tech-icons img {
+    width: 45px;
+  }
 }
